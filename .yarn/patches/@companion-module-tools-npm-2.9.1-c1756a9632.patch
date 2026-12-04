@@ -1,0 +1,18 @@
+diff --git a/scripts/lib/build-util.js b/scripts/lib/build-util.js
+index 4fd9b6dc0541541bb2a51dc0c29cc04a43ef65f7..92d4d1bfb8de0b0bc5561137d37911c8df9279ed 100644
+--- a/scripts/lib/build-util.js
++++ b/scripts/lib/build-util.js
+@@ -263,12 +263,5 @@ export async function buildPackage(frameworkPackageName, validateManifest, modul
+ 	tgzFile += '.tgz'
+ 	console.log('Writing compressed package output to', tgzFile)
+ 
+-	await tar
+-		.create(
+-			{
+-				gzip: true,
+-			},
+-			[packageBaseDir],
+-		)
+-		.pipe(fs.createWriteStream(tgzFile))
++	await tar.create({ file: tgzFile, gzip: true }, [packageBaseDir])
+ }
