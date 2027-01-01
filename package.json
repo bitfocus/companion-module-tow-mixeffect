@@ -28,7 +28,7 @@
 		"@companion-module/base": "~1.14.1"
 	},
 	"resolutions": {
-		"@companion-module/tools/tar": "8.0.4"
+		"@companion-module/tools/tar": "8.2.3"
 	},
 	"prettier": "@companion-module/tools/.prettierrc.json"
 }
